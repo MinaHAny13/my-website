@@ -1,0 +1,83 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+header{background-color: #1B4332;
+padding: 20PX 50PX;}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{object-fit: contain;
+justify-self: center;
+width: 170px;
+height: 60;}
+ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+h2 {
+    color: white;
+    font-size: 24px;
+}
+.kap{background-color: lightgrey; padding: 50px 20px; text-align: center;}
+.kap h1{font-size: 42px; margin-bottom: 15px;}
+.kap p{ font-size: 20; margin-bottom: 20px;}
+.lo{background-color: #1B4332; color: white;
+   border-radius: 8px;padding: 12px 18px;}
+   .container{text-align: center;}
+   
+.about- {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f1f5f2;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #1B4332;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+.ho{background-color: #1B4332; color: white;
+   border-radius: 8px;padding: 12px 18px;}
+   .bb{text-align: center;}
+   .intro{background-color: lightgrey ;border: 8px;text-align: center;font-size: 40px; margin-top: 15px;}
+
+   
+   .projects-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 14px;
+    width: 100%;
+}
+
+   .project-card {
+    width: 30%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: white;
+    
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+   
