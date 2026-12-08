@@ -132,12 +132,55 @@ margin-bottom: 10px;
 .card1 {background-color: #1B4332; color: white;padding: 20px;}
 .card1 h2{text-align: center;}
 .card2 {padding: 20px;color: black;font-size: 20px; }
+
 .card2 h2{text-align: center; color: black;}
 .card3{background-color: #1B4332; padding: 20px; color: white; font-size: 20px;}
 .card3 h2{color: white; text-align: center;}
 .card4 {color: black; padding: 20px;font-size: 20px;}
+
 .card4 h2{color: black;text-align: center;}
 .card1 img{width: 130px;height: 150px; text-align: center; margin: auto; display: block; }
 .card2 img{width: 130px;height: 150px; text-align: center;  margin:auto ; display: block;}
 .card3 img{width: 130px;height: 150px; text-align: center;  margin: auto;display: block;}
 .card4 img{width: 130px;height: 150px; text-align: center;  margin: auto;display: block;}
+.sf{background-color: #1B4332;}
+.sf h1{text-align: center; padding: 20px;color: white;}
+.sf p{text-align: center; font-size: 27px; color:white; padding: 20px;}
+.projectes{display: flex;flex-direction: row;}
+.project1{display: flex; flex-direction: column;border: 5px solid #101827 ;margin: 10px; border-radius: 8px;}
+.project1 img{width: 350px; height: 200px;padding: 10px;}
+.project1 h1{padding: 8px;}
+.project1 p{padding: 8px;}
+.teacha span{ color: black; border-radius: 5px; padding: auto;}
+
+.html{background-color: #e34f26;}
+.CSS{background-color: #1572B6;}
+.project2{ display: flex;flex-direction: column;border: #101827 solid 5px; margin: 10px; border-radius: 8px;}
+.project2 img{width: 350px; height: 200px;padding: 10px;}
+.project2 h1{padding: 8px;}
+.project2 p{padding: 8px;}
+
+.js{background-color: purple;}
+
+.teach span{ color: black; border-radius: 5px; padding: auto;}
+
+.project3{ display: flex;flex-direction: column;border: #101827 solid 5px; margin: 10px; border-radius: 8px;}
+.project3 img{width: 350px; height: 200px;padding: 10px;}
+.project3 h1{padding: 8px;}
+.project3 p{padding: 8px;}
+
+.project4{ display: flex;flex-direction: column;border: #101827 solid 5px; margin: 10px; border-radius: 8px;}
+.project4 img{width: 350px; height: 200px;padding: 10px;}
+.project4 h1{padding: 8px;}
+.project4 p{padding: 8px;}
+
+.project5{ display: flex;flex-direction: column;border: #101827 solid 5px; margin: 10px; border-radius: 8px;}
+.project5 img{width: 350px; height: 200px;padding: 10px;}
+.project5 h1{padding: 8px;}
+.project5 p{padding: 8px;}
+
+.project6{ display: flex;flex-direction: column;border: #101827 solid 5px; margin: 10px; border-radius: 8px;}
+.project6 img{width: 350px; height: 200px;padding: 10px;}
+.project6 h1{padding: 8px;}
+.project6 p{padding: 8px;}
+.proq{display: flex; flex-direction: row; justify-content: center;}
